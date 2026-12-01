@@ -1,6 +1,6 @@
 latest:
-    hash: fc84864e0cc491eaded0da14a5de3cefb23bca85e8a9756c151a25b8a1dcf58a
+    hash: 718c9b46b78298ff7d9a435756cac1cf87a4fe6f9c1aa4291682e5365e1b22c4
     algorithm: sha256
-    version: 1.7.0
+    version: 1.8.0
     file: latest-x86_64.AppImage
-    size: 306.43 MB
+    size: 306.49 MB
