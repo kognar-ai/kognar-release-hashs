@@ -1,6 +1,6 @@
 latest:
-    hash: 8e9594e4ea55f437de27eee4927b3b863fb598e733ca44000d29fa4b90926b9a
+    hash: 298ff045a3d4db0cce813acbcc23068e3a582d012384eb3f11385019bcb6b7f3
     algorithm: sha256
-    version: 1.8.1
+    version: 1.8.2
     file: latest-arm64.dmg
-    size: 297.95 MB
+    size: 296.99 MB
