@@ -1,6 +1,6 @@
 latest:
-    hash: 72c263a84b722e4a12b58221c48d6a558986e9acaeca71a2c1c984fa87e88447
+    hash: 66a1bea83a19edc5bacedca4f6f3194841a036f642bd764e80bcc4c2f45eac04
     algorithm: sha256
-    version: 1.8.2
+    version: 1.8.3
     file: latest-x64-setup.exe
-    size: 248.58 MB
+    size: 248.57 MB
